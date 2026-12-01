@@ -127,13 +127,14 @@
   "canonical_prompt": "DAILY_BRIEFING_PROMPT.md",
   "configuration_is_executed_by_runner_not_site_builder": true,
   "content_recency": {
-    "selection": "freshness_and_relevance_over_exact_issue_day",
+    "selection": "research_exact_issue_day_other_sections_by_freshness_and_relevance",
     "preferred_days": 7,
     "maximum_days": 30,
     "anchor": "content_as_of_first_actual_execution",
     "pin_anchor_on_retry": true,
     "backfill": "disclose_gathering_date_and_allow_current_recent_work_unless_explicit_historical_reconstruction",
-    "exact_publication_day_required": false,
+    "exact_publication_day_required": true,
+    "exact_publication_day_scope": "research_only",
     "source_dates_must_be_truthful": true
   },
   "execution_metadata": {
